@@ -4,6 +4,9 @@
 > project cannot confirm or rule out heart disease. For any health
 > concern, consult a qualified doctor.
 
+> ## 🚀 Live Demo
+👉 [Try the app here](https://heart-disease-risk-prediction-piyushmahajan.streamlit.app/)
+
 Same project structure, trained on **real data: 70,000 patient
 examination records**.
 
